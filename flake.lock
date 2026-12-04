@@ -86,11 +86,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1796273181,
-        "narHash": "sha256-MN2ZdzrPlrGpCDaAGJjwmh6ZkjviZ9M6z7droxHjb7k=",
+        "lastModified": 1796364393,
+        "narHash": "sha256-wj5sDagxt0+KUqY/6OMi3VlAIFCf/gr0O0/xV/NuLII=",
         "owner": "cypherpunktech",
         "repo": "zcash.nix",
-        "rev": "3152b03b3f8d66f33ee95ec4c3720942f48ac99f",
+        "rev": "790d1ca8353124874e1d73a334f4cb48ff1b1690",
         "type": "github"
       },
       "original": {
