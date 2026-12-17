@@ -22,11 +22,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797294582,
-        "narHash": "sha256-wh8Pnx5zmTkWtD1m51O4MbTtpV55y61KSLTyb7VQNjc=",
+        "lastModified": 1797455030,
+        "narHash": "sha256-Hfj9Ae0p9fi2b+O5NY3ohlPrzF4oZhR4WtuWeVP8AvY=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "30b364446a7aa3aeffd1995c318a599063e6d541",
+        "rev": "5d67bbb77f884d1241d78cc7037efa20762c5294",
         "type": "github"
       },
       "original": {
@@ -86,11 +86,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1797384309,
-        "narHash": "sha256-5EjknOnwoSy2CuWOr1ifWRfYm1xJ4bI3WqsiloBs84Q=",
+        "lastModified": 1797508677,
+        "narHash": "sha256-wz+2OuEhx+pWVwuktMtiVeMIiOfYDHNGa6K9Fts8ong=",
         "owner": "cypherpunktech",
         "repo": "zcash.nix",
-        "rev": "78c548fd4c7c5def0fefb2af47678a761c79d560",
+        "rev": "9b8b6331bd00342e78b6afc9b0b58b44aa09c0af",
         "type": "github"
       },
       "original": {
